@@ -1,1 +1,1 @@
-Semoga Dapat Bermanfaat :)
+Semoga Dapat Bermanfaat bagi teman-teman semua :)
