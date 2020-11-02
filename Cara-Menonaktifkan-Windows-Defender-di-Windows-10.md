@@ -13,3 +13,5 @@
 4. Lalu pada bagian `Real-time protection` di `off `kan, dan selesai.
 
 ![4](https://user-images.githubusercontent.com/64933556/97880808-30e98200-1d54-11eb-9f17-c5ed0698654a.png)
+
+5. Ketika laptop di restart dan dihidupkan kembali maka akan otomastis Real-time protection on
