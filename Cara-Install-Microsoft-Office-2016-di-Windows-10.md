@@ -1,3 +1,5 @@
+_Catatan sebelum mulai: silahkan ikuti semua langkah-langkah dibawah ini supaya instalasinya berhasil!!!_
+
 1. Silahkan download file ISO Microsoft Officenya terlebih dahulu, file ISO-nya bisa download disini
 
 2. Sebelum filenya diekstrak, silahkan **matikan antivirus terlebih dahulu**, mengapa harus mematikan antivirus? karena pada antivirus menggunakan pendekatan heuristik dalam pendeteksian virusnya, dan aplikasi ini bukan merupakan aplikasi resminya.
