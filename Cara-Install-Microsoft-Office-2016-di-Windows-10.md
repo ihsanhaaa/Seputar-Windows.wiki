@@ -24,7 +24,7 @@ _Catatan sebelum mulai: silahkan ikuti semua langkah-langkah dibawah ini supaya 
 ![2](https://user-images.githubusercontent.com/64933556/106841938-ed0a5f80-6657-11eb-9ecb-a7bc82938a7a.png)
 
 
-6. Disini saya akan menginstal Office 2016, jadi ikutin aja apa yang ada di gambar di bawah ini. Jika sudah sama **klik tombol Install Office**.
+6. Disini saya akan menginstal Office 2016, jadi ikutin aja apa yang ada di gambar di bawah ini. Jika sudah sama langsung aja **klik tombol Install Office**.
 
 ![3](https://user-images.githubusercontent.com/64933556/106841942-eed42300-6657-11eb-825c-296e387deb4a.png)
 
