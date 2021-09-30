@@ -13,3 +13,6 @@
 
 Sumber:
 https://degananda.com/cara-install-python-pip-package-installer-pada-windows/
+
+
+https://phoenixnap.com/kb/install-pip-windows
