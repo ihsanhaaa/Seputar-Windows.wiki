@@ -4,6 +4,8 @@ download [Xperia Companion](https://www.sony.co.id/en/electronics/support/articl
 
 download [newsflasher](https://drive.google.com/file/d/15wANz4JSsr86fDjrIscA4Xmx9A2ApbTN/view?usp=sharing)
 
+download firmware OS [ANDROID 11](https://drive.google.com/uc?id=1-Z-EO_P5IhOnOtIaYjNYscNwhduli1Dz&export=download)
+
 
 
 
