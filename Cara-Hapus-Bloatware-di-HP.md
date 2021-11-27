@@ -1,3 +1,5 @@
+download aplikasi app inspector di playstore, aplikasi ini digunakan untuk mengecek package name yang berfungsi ketika kita untuk mengapus aplikasi di hp
+
 aktifkan mode pengembang di setting
 
 aktifkan debugging USB
