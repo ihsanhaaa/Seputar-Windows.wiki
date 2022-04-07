@@ -1,39 +1,70 @@
-1. Download Visual Studio Code
-2. Download dan install SDK Flutter terlebih dahulu, bisa download di [Download Flutter](https://flutter.dev/docs/get-started/install)
-3. Download [Gradle](https://gradle.org/releases/), pilih yang binary download.
-4. Download [SDK Android Studio](https://developer.android.com/studio/releases/platform-tools)
-5. Download [OpenJDK](https://github.com/AdoptOpenJDK/openjdk8-binaries/releases), download file yang bertipe .ZIP
-6. Download [scrcpy](https://github.com/Genymobile/scrcpy), dipilih sesuai OS masing-masing
-7. Ekstrak semua file yang di download tadi, simpan dalam satu folder, disini saya membuat folder baru yang bernama `Android`
-8. Untuk sdk-tools-windows dibuat folder baru, disini saya membaut folder yang bernama `sdk`
-9. Untuk namanya folder hasil ekstrak tadi versinya dihapus, jadi tinggal nama aplikasi saja.
-10. Jika sudah selesai di ekstrak, pindahkan ke `Local Disk C (System C)`.
-11. Lalu buka `cmd`, kemudian ketikan perintah berikut:
+# File yg harus didownload :
 
-> `setx JAVA_HOME "C:\Android\openjdk"`
+1. Download SDK Flutter, link download https://docs.flutter.dev/get-started/install
 
-> `setx ANDROID_HOME "C:\Android\sdk"`
+2. Download Command Line Tools, link download https://developer.android.com/studio?hl=id&gclid=CjwKCAjw9LSSBhBsEiwAKtf0nyDor4h6F4Pi8cEK2gDfVz32o8UlWNEl3s8r0tFhs7orgT6t-zKBWRoCcBEQAvD_BwE&gclsrc=aw.ds
 
-> `setx ANDROID_SDK_ROOT "C:\Android\sdk"`
+3. Download Open JDK, link download https://adoptium.net/temurin/releases/
 
-> `setx path "%path%;"C:\Android\openjdk\bin;C:\Android\sdk\tools\bin;C:\Android\sdk\platform-tools;C:\Android\gradle\bin;C:\Android\scrcpy"`
+4. Download Visual Studio Code, link download https://code.visualstudio.com/download
 
-> `sdkmanager --sdk_root=%ANDROID_HOME% "platform-tools"`
+# Konfigurasi Directory File :
 
-> `sdkmanager --sdk_root=%ANDROID_HOME% "system-images;android-29;default;x86_64"`
+1. Buat folder `**Android **`di partisi C:
 
-> `sdkmanager --sdk_root=%ANDROID_HOME% "build-tools;29.0.1"`
+2. Buat folder `**sdk **`di dalam folder `Android`
 
-> `sdkmanager --sdk_root=%ANDROID_HOME% "platforms;android-29"`
+3. Buat folder `**cmdline-tools/latest**` didalam folder `sdk`
 
-> `sdkmanager --licenses`
+4. Ekstrak **`SDK Flutter`** ke folder Android
+
+5. Ekstrak `**Command Line Tools**` ke dalam folder **`latest `**
 
 
-> `sdkmanager --sdk_root=${ANDROID_HOME} for linux`
+# Setting Environment, Flutter dan SDK :
+
+## 1. Set system environtment variable
+
+   Buka CMD lalu ketik :
+
+   a. `setx ANDROID_HOME C:\Android`
+
+   b. `setx Path C:\Android\flutter\bin;C:\Android\sdk\cmdline-tools\latest\bin`
+
+   Close CMD
+
+## 2. Instal Open JDK
+
+   a. Buka CMD
+
+   b. Ketik `java -version` 
+
+      kemudian enter (untuk melihat versi java yg sudah terinstal)
+
+
+## Untuk step 3-9 Pastikan PC/Laptop terkoneksi ke internet...!! 
+
+3. Ketik `sdkmanager “platform-tools”`
+
+4. Ketik `sdkmanager “platforms;android-30”`
+
+5. Ketik `sdkmanager “build-tools;30.0.0”`
+
+6. Ketik `sdkmanager --licenses`
+
+7. Ketik `flutter doctor --android-licenses`
+
+8. Ketik `flutter doctor` untuk mengecek konfigurasi
+
+9. Instal VS Code
+
+   a. Instal Extension Flutter dan Dart
+
+10. Selesai
 
 
 Sumber:
 
-https://www.youtube.com/watch?reload=9&v=wuJyMkc86MU&feature=youtu.be
+https://www.youtube.com/watch?v=SE4s8ewcL0I
 
 
