@@ -1,0 +1,1 @@
+Silahkan kunjungi website [https://carbon.now.sh/](https://carbon.now.sh/), lalu copy dan paste coding yang ingin di screenshot
