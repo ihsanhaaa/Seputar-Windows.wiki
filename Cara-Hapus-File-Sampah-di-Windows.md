@@ -1,3 +1,5 @@
+**Prefetch** berfungsi untuk “merekam” data dan informasi detail tentang program-program yang di load komputer. Jadi Windows akan mentracking bagaimana aktivitas komputer kamu ketika nge-load program dan program apa saja yang sering kamu load
+
 1. Tekan tombol `CMD + R` dikeyboard, lalu ketikkan perintah `Prefetch`
 2. lalu tekan **OK**
 
