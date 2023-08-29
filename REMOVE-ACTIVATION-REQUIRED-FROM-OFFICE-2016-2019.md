@@ -15,3 +15,4 @@
    Untuk 64 BIT `cscript "%ProgramFiles%\Microsoft Office\Office16\ospp.vbs" /unpkey:masukkan 5 kode terakhir seperti pada gambar`
 
 
+sumber: https://www.youtube.com/watch?v=BHaVJHl8rN0&t=53s
